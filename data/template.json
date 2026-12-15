@@ -16,12 +16,12 @@
         "contracts",
         "legal consultation"
       ],
-      "ogImage": "/images/hero/hero-2.jpg"
+      "ogImage": "/images/hero/hero-2.webp"
     },
     "Header": {
       "variants": {
         "JusticeBridgeHeader1": {
-          "logo": "/images/logo/logo.png",
+          "logo": "/images/logo/logo.webp",
           "logoAlt": "LexJustislogo",
           "topBar": {
             "notice": "Template website — profiles and content are for demonstration only.",
@@ -143,7 +143,7 @@
                 }
               ],
               "feature": {
-                "image": "/images/misc/consult.jpg",
+                "image": "/images/misc/consult.webp",
                 "title": "Not sure where your matter fits?",
                 "text": "Describe it once and we route it to the right practice area.",
                 "link": {
@@ -228,8 +228,8 @@
     "Footer": {
       "variants": {
         "JusticeBridgeFooter1": {
-          "backgroundImage": "/images/hero/hero-1.jpg",
-          "logo": "/images/logo/logo.png",
+          "backgroundImage": "/images/hero/hero-1.webp",
+          "logo": "/images/logo/logo.webp",
           "logoAlt": "LexJustislogo",
           "description": "A bridge between people and the law — legal assistance, documentation, independent lawyers and education in one calm place.",
           "ctaBand": {
@@ -1241,7 +1241,7 @@
               "title": "Safeguarding justice,",
               "highlight": "solving issues.",
               "text": "Legal help, documentation and education — explained clearly, delivered with care.",
-              "image": "/images/hero/hero-1.jpg",
+              "image": "/images/hero/hero-1.webp",
               "imageAlt": "Bronze statue of Lady Justice holding the scales",
               "imagePosition": "72% 35%",
               "primary": {
@@ -1253,7 +1253,7 @@
                 "number": "+1 (000) 000-0000"
               },
               "stat": {
-                "image": "/images/lawyers/lawyer-2.jpg",
+                "image": "/images/lawyers/lawyer-2.webp",
                 "imageAlt": "Demonstration lawyer portrait",
                 "value": 11,
                 "suffix": "",
@@ -1296,11 +1296,11 @@
               "description": "",
               "images": [
                 {
-                  "src": "/images/about/about-1.jpg",
+                  "src": "/images/about/about-1.webp",
                   "alt": "A person signing a legal document"
                 },
                 {
-                  "src": "/images/misc/books.jpg",
+                  "src": "/images/misc/books.webp",
                   "alt": "Law books on a desk"
                 }
               ],
@@ -1337,7 +1337,7 @@
                 "label": "All Legal Services",
                 "url": "/legal-services"
               },
-              "backgroundImage": "/images/misc/court.jpg",
+              "backgroundImage": "/images/misc/court.webp",
               "learnMore": "Learn more",
               "cta": {
                 "title": "Not sure which area fits?",
@@ -1389,7 +1389,7 @@
                   "url": "/agreements-contracts"
                 }
               ],
-              "image": "/images/services/documentation.jpg",
+              "image": "/images/services/documentation.webp",
               "link": {
                 "label": "See all documents",
                 "url": "/legal-documentation"
@@ -1404,7 +1404,7 @@
               "title": "Honest guidance,",
               "highlight": "careful work.",
               "description": "",
-              "image": "/images/misc/court.jpg",
+              "image": "/images/misc/court.webp",
               "features": [
                 {
                   "icon": "MessageSquare",
@@ -1468,7 +1468,7 @@
         "HomeHow": {
           "variants": {
             "JusticeBridgeHow1": {
-              "backgroundImage": "/images/hero/hero-3.jpg",
+              "backgroundImage": "/images/hero/hero-3.webp",
               "eyebrow": "How It Works",
               "title": "Four steps from",
               "highlight": "question to clarity.",
@@ -1495,7 +1495,7 @@
                   "text": "Documents, notices or representation as needed."
                 }
               ],
-              "image": "/images/misc/courthouse.jpg",
+              "image": "/images/misc/courthouse.webp",
               "link": {
                 "label": "Book a Consultation",
                 "url": "/consultation"
@@ -1516,7 +1516,7 @@
                   "icon": "Shield",
                   "title": "If you are detained",
                   "summary": "Core protections when dealing with police.",
-                  "image": "/images/services/criminal.jpg",
+                  "image": "/images/services/criminal.webp",
                   "rights": [
                     "To know the reason",
                     "To request a lawyer",
@@ -1529,7 +1529,7 @@
                   "icon": "ShoppingBag",
                   "title": "As a consumer",
                   "summary": "What sellers commonly owe you.",
-                  "image": "/images/services/consumer.jpg",
+                  "image": "/images/services/consumer.webp",
                   "rights": [
                     "Goods that work as described",
                     "Honest advertising",
@@ -1542,7 +1542,7 @@
                   "icon": "Briefcase",
                   "title": "At work",
                   "summary": "Baseline protections in most workplaces.",
-                  "image": "/images/services/employment.jpg",
+                  "image": "/images/services/employment.webp",
                   "rights": [
                     "Agreed pay on time",
                     "A safe workplace",
@@ -1555,7 +1555,7 @@
                   "icon": "Lock",
                   "title": "Online",
                   "summary": "Your data and identity in digital spaces.",
-                  "image": "/images/services/cyber.jpg",
+                  "image": "/images/services/cyber.webp",
                   "rights": [
                     "Know what data is collected",
                     "Request correction",
@@ -1584,7 +1584,7 @@
                   "title": "Legal Guides",
                   "text": "Step-by-step explainers.",
                   "url": "/legal-resources",
-                  "image": "/images/misc/library.jpg",
+                  "image": "/images/misc/library.webp",
                   "label": "Guides"
                 },
                 {
@@ -1606,7 +1606,7 @@
                   "title": "Courts Map",
                   "text": "How courts are organised.",
                   "url": "/courts-jurisdiction",
-                  "image": "/images/misc/courthouse.jpg",
+                  "image": "/images/misc/courthouse.webp",
                   "label": "Courts"
                 },
                 {
@@ -1641,7 +1641,7 @@
               "title": "Questions,",
               "highlight": "answered.",
               "description": "",
-              "image": "/images/misc/writing.jpg",
+              "image": "/images/misc/writing.webp",
               "faqs": [
                 {
                   "question": "Is LexJustisa law firm?",
@@ -1677,7 +1677,7 @@
             "JusticeBridgeAboutIntro1": {
               "statement": "We started with a simple belief: people deserve to understand the law that shapes their lives —",
               "highlight": "before, during and after they need it.",
-              "image": "/images/about/about-3.jpg",
+              "image": "/images/about/about-3.webp",
               "columns": [
                 {
                   "title": "Assistance",
@@ -1702,7 +1702,7 @@
         "AboutValues": {
           "variants": {
             "JusticeBridgeAboutValues1": {
-              "backgroundImage": "/images/misc/assembly.jpg",
+              "backgroundImage": "/images/misc/assembly.webp",
               "eyebrow": "Our Values",
               "title": "What we",
               "highlight": "stand for.",
@@ -1712,19 +1712,19 @@
                   "icon": "Scale",
                   "title": "Fairness",
                   "text": "Every person is treated with equal respect.",
-                  "image": "/images/hero/hero-1.jpg"
+                  "image": "/images/hero/hero-1.webp"
                 },
                 {
                   "icon": "Eye",
                   "title": "Transparency",
                   "text": "Clear scope, clear steps, clear limits.",
-                  "image": "/images/misc/writing.jpg"
+                  "image": "/images/misc/writing.webp"
                 },
                 {
                   "icon": "HandHeart",
                   "title": "Care",
                   "text": "Legal problems are human problems first.",
-                  "image": "/images/services/family.jpg"
+                  "image": "/images/services/family.webp"
                 }
               ]
             }
@@ -1759,14 +1759,14 @@
                   "text": "We stay available as the matter evolves."
                 }
               ],
-              "image": "/images/misc/desk.jpg"
+              "image": "/images/misc/desk.webp"
             }
           }
         },
         "AboutStats": {
           "variants": {
             "JusticeBridgeAboutStats1": {
-              "image": "/images/misc/library.jpg",
+              "image": "/images/misc/library.webp",
               "stats": [
                 {
                   "value": 11,
@@ -1808,11 +1808,11 @@
               ],
               "images": [
                 {
-                  "src": "/images/about/about-4.jpg",
+                  "src": "/images/about/about-4.webp",
                   "alt": "A team discussing a matter"
                 },
                 {
-                  "src": "/images/misc/workshop.jpg",
+                  "src": "/images/misc/workshop.webp",
                   "alt": "Two professionals planning at a whiteboard"
                 }
               ],
@@ -1849,7 +1849,7 @@
                 {
                   "title": "Individuals & families",
                   "text": "Everyday legal questions answered with patience.",
-                  "image": "/images/services/family.jpg",
+                  "image": "/images/services/family.webp",
                   "points": [
                     "Family & property",
                     "Consumer complaints",
@@ -1859,7 +1859,7 @@
                 {
                   "title": "Founders & businesses",
                   "text": "Structure, contracts and compliance for growth.",
-                  "image": "/images/services/corporate.jpg",
+                  "image": "/images/services/corporate.webp",
                   "points": [
                     "Corporate & IP",
                     "Employment",
@@ -1898,7 +1898,7 @@
                   "id": "personal",
                   "label": "Personal",
                   "icon": "UserRound",
-                  "image": "/images/services/documentation.jpg",
+                  "image": "/images/services/documentation.webp",
                   "documents": [
                     {
                       "title": "Affidavit",
@@ -1926,7 +1926,7 @@
                   "id": "property",
                   "label": "Property",
                   "icon": "House",
-                  "image": "/images/services/property.jpg",
+                  "image": "/images/services/property.webp",
                   "documents": [
                     {
                       "title": "Sale Agreement",
@@ -1954,7 +1954,7 @@
                   "id": "business",
                   "label": "Business",
                   "icon": "Building2",
-                  "image": "/images/services/corporate.jpg",
+                  "image": "/images/services/corporate.webp",
                   "documents": [
                     {
                       "title": "Partnership Deed",
@@ -1985,12 +1985,12 @@
         "DocumentationChecklist": {
           "variants": {
             "JusticeBridgeDocumentationChecklist1": {
-              "backgroundImage": "/images/misc/writing.jpg",
+              "backgroundImage": "/images/misc/writing.webp",
               "eyebrow": "Before We Draft",
               "title": "What makes a",
               "highlight": "good document.",
               "description": "",
-              "image": "/images/misc/writing.jpg",
+              "image": "/images/misc/writing.webp",
               "items": [
                 {
                   "title": "Correct parties",
@@ -2065,7 +2065,7 @@
         "NoticeAnatomy": {
           "variants": {
             "JusticeBridgeNoticeAnatomy1": {
-              "backgroundImage": "/images/misc/desk.jpg",
+              "backgroundImage": "/images/misc/desk.webp",
               "eyebrow": "Anatomy of a Notice",
               "title": "What a well-drafted",
               "highlight": "notice contains.",
@@ -2135,7 +2135,7 @@
                   "text": "Track replies and next steps."
                 }
               ],
-              "image": "/images/services/notices.jpg",
+              "image": "/images/services/notices.webp",
               "note": "Received a notice? Do not ignore it — we can help you draft a measured reply."
             }
           }
@@ -2209,12 +2209,12 @@
         "ContractClauses": {
           "variants": {
             "JusticeBridgeContractClauses1": {
-              "backgroundImage": "/images/misc/paperwork.jpg",
+              "backgroundImage": "/images/misc/paperwork.webp",
               "eyebrow": "Key Clauses",
               "title": "Clauses worth",
               "highlight": "reading twice.",
               "description": "",
-              "image": "/images/misc/paperwork.jpg",
+              "image": "/images/misc/paperwork.webp",
               "clauses": [
                 {
                   "question": "Termination",
@@ -2247,7 +2247,7 @@
               "title": "Already have a draft?",
               "highlight": "We'll review it.",
               "description": "Send the contract and your concerns. Counsel will highlight risks and suggest balanced edits.",
-              "image": "/images/about/about-2.jpg",
+              "image": "/images/about/about-2.webp",
               "points": [
                 "Risk highlights in plain language",
                 "Suggested redlines",
@@ -2300,7 +2300,7 @@
                   "icon": "Shield",
                   "title": "If you are detained",
                   "summary": "Core protections when dealing with police and authorities.",
-                  "image": "/images/services/criminal.jpg",
+                  "image": "/images/services/criminal.webp",
                   "rights": [
                     "To be told the reason for arrest",
                     "To consult a lawyer",
@@ -2314,7 +2314,7 @@
                   "icon": "ShoppingBag",
                   "title": "As a consumer",
                   "summary": "Protections when buying goods and services.",
-                  "image": "/images/services/consumer.jpg",
+                  "image": "/images/services/consumer.webp",
                   "rights": [
                     "Products of acceptable quality",
                     "Accurate information and advertising",
@@ -2327,7 +2327,7 @@
                   "icon": "Briefcase",
                   "title": "At work",
                   "summary": "Baseline rights in the workplace.",
-                  "image": "/images/services/employment.jpg",
+                  "image": "/images/services/employment.webp",
                   "rights": [
                     "Payment of agreed wages",
                     "Safe working conditions",
@@ -2341,7 +2341,7 @@
                   "icon": "House",
                   "title": "As a tenant",
                   "summary": "Living in rented property.",
-                  "image": "/images/services/property.jpg",
+                  "image": "/images/services/property.webp",
                   "rights": [
                     "A written agreement",
                     "Notice before eviction",
@@ -2354,7 +2354,7 @@
                   "icon": "Heart",
                   "title": "In the family",
                   "summary": "Personal and family relationships.",
-                  "image": "/images/services/family.jpg",
+                  "image": "/images/services/family.webp",
                   "rights": [
                     "Protection from domestic abuse",
                     "Children's best interests considered",
@@ -2366,7 +2366,7 @@
                   "icon": "Lock",
                   "title": "Online",
                   "summary": "Data, privacy and digital safety.",
-                  "image": "/images/services/cyber.jpg",
+                  "image": "/images/services/cyber.webp",
                   "rights": [
                     "Know what data is collected",
                     "Correct inaccurate data",
@@ -2402,7 +2402,7 @@
                   "text": "Speak to a lawyer or relevant helpline early."
                 }
               ],
-              "image": "/images/misc/consult.jpg"
+              "image": "/images/misc/consult.webp"
             }
           }
         },
@@ -2483,7 +2483,7 @@
                   "text": "Power to review decisions of lower courts."
                 }
               ],
-              "image": "/images/misc/assembly.jpg"
+              "image": "/images/misc/assembly.webp"
             }
           }
         },
@@ -2502,7 +2502,7 @@
                 "Address the judge respectfully",
                 "Speak only when invited"
               ],
-              "image": "/images/misc/court.jpg"
+              "image": "/images/misc/court.webp"
             }
           }
         },
@@ -2563,7 +2563,7 @@
         "Glossary": {
           "variants": {
             "JusticeBridgeGlossary1": {
-              "backgroundImage": "/images/misc/books.jpg",
+              "backgroundImage": "/images/misc/books.webp",
               "eyebrow": "Glossary",
               "title": "Legal terms,",
               "highlight": "decoded.",
@@ -2679,7 +2679,7 @@
               "title": "A calm, structured",
               "highlight": "first conversation.",
               "description": "",
-              "image": "/images/misc/consult.jpg",
+              "image": "/images/misc/consult.webp",
               "expectations": [
                 {
                   "icon": "Clock",
@@ -2780,7 +2780,7 @@
                   "label": "Contact Us",
                   "url": "/contact"
                 },
-                "image": "/images/misc/consult.jpg"
+                "image": "/images/misc/consult.webp"
               }
             }
           }
@@ -2834,7 +2834,7 @@
                   ]
                 }
               ],
-              "image": "/images/misc/courthouse.jpg",
+              "image": "/images/misc/courthouse.webp",
               "mapLink": {
                 "label": "Open in Maps",
                 "url": "https://www.google.com/maps/search/?api=1&query=Courtside+Avenue"
@@ -2877,7 +2877,7 @@
               "title": "Worked with us?",
               "highlight": "Tell us how it went.",
               "description": "Your feedback helps us explain things better for the next person.",
-              "backgroundImage": "/images/misc/meeting.jpg",
+              "backgroundImage": "/images/misc/meeting.webp",
               "points": [
                 "Takes two minutes",
                 "Published only with your consent",
@@ -2901,7 +2901,7 @@
               "title": "Recognised for",
               "highlight": "access & care.",
               "description": "Sample recognitions that show how awards can be presented on this template.",
-              "backgroundImage": "/images/misc/library.jpg",
+              "backgroundImage": "/images/misc/library.webp",
               "sampleLabel": "Sample",
               "items": [
                 {
@@ -2962,31 +2962,31 @@
                   "year": "2021",
                   "title": "The platform opens",
                   "text": "Legal help, documents and education brought together in one place.",
-                  "image": "/images/about/about-1.jpg"
+                  "image": "/images/about/about-1.webp"
                 },
                 {
                   "year": "2022",
                   "title": "Rights library launched",
                   "text": "Plain-language explainers on everyday rights go live.",
-                  "image": "/images/misc/books.jpg"
+                  "image": "/images/misc/books.webp"
                 },
                 {
                   "year": "2023",
                   "title": "Community workshops",
                   "text": "Free legal awareness sessions begin with local partners.",
-                  "image": "/images/misc/assembly.jpg"
+                  "image": "/images/misc/assembly.webp"
                 },
                 {
                   "year": "2024",
                   "title": "Online consultations",
                   "text": "A three-step consultation request makes the first step easier.",
-                  "image": "/images/misc/consult.jpg"
+                  "image": "/images/misc/consult.webp"
                 },
                 {
                   "year": "2025",
                   "title": "Eleven practice areas",
                   "text": "The network grows to cover eleven areas of law.",
-                  "image": "/images/misc/courthouse.jpg"
+                  "image": "/images/misc/courthouse.webp"
                 }
               ]
             }
@@ -2999,7 +2999,7 @@
               "title": "Recognition is earned",
               "highlight": "case by case.",
               "description": "We measure ourselves by how clearly people understand their options, not by trophies.",
-              "image": "/images/about/about-4.jpg",
+              "image": "/images/about/about-4.webp",
               "items": [
                 {
                   "icon": "MessageSquare",
@@ -3204,7 +3204,7 @@
               "title": "Words from the",
               "highlight": "people we help.",
               "description": "Sample client stories showing how feedback can be presented.",
-              "image": "/images/misc/meeting.jpg",
+              "image": "/images/misc/meeting.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3225,7 +3225,7 @@
               "title": "Quiet work,",
               "highlight": "noticed.",
               "description": "Sample recognitions and milestones for this template.",
-              "image": "/images/misc/library.jpg",
+              "image": "/images/misc/library.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3246,7 +3246,7 @@
               "title": "Law should feel",
               "highlight": "within reach.",
               "description": "A legal services platform built on clarity, access and respect.",
-              "image": "/images/about/about-2.jpg",
+              "image": "/images/about/about-2.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3263,7 +3263,7 @@
               "title": "Legal services for",
               "highlight": "real life.",
               "description": "Eleven practice areas, one clear path to help.",
-              "image": "/images/hero/hero-2.jpg",
+              "image": "/images/hero/hero-2.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3280,7 +3280,7 @@
               "title": "Documents done",
               "highlight": "properly.",
               "description": "Drafting, review and filing support for the papers that matter.",
-              "image": "/images/services/documentation.jpg",
+              "image": "/images/services/documentation.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3297,7 +3297,7 @@
               "title": "Say it formally,",
               "highlight": "say it right.",
               "description": "Send, receive and respond to legal notices with confidence.",
-              "image": "/images/services/notices.jpg",
+              "image": "/images/services/notices.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3314,7 +3314,7 @@
               "title": "Agreements that",
               "highlight": "hold up.",
               "description": "Clear, balanced contracts for people and businesses.",
-              "image": "/images/services/contracts.jpg",
+              "image": "/images/services/contracts.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3331,7 +3331,7 @@
               "title": "Meet the",
               "highlight": "counsel.",
               "description": "Demonstration profiles showing how independent lawyers can be presented.",
-              "image": "/images/misc/meeting.jpg",
+              "image": "/images/misc/meeting.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3348,7 +3348,7 @@
               "title": "Lawyer",
               "highlight": "profile.",
               "description": "",
-              "image": "/images/misc/meeting.jpg",
+              "image": "/images/misc/meeting.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3365,7 +3365,7 @@
               "title": "Know your",
               "highlight": "rights.",
               "description": "Everyday rights, explained in plain language.",
-              "image": "/images/misc/court.jpg",
+              "image": "/images/misc/court.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3382,7 +3382,7 @@
               "title": "How the courts",
               "highlight": "fit together.",
               "description": "A general map of court levels and how jurisdiction is decided.",
-              "image": "/images/misc/courthouse.jpg",
+              "image": "/images/misc/courthouse.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3399,7 +3399,7 @@
               "title": "Learn the law,",
               "highlight": "at your pace.",
               "description": "Guides, checklists, a glossary and helplines.",
-              "image": "/images/misc/library.jpg",
+              "image": "/images/misc/library.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3416,7 +3416,7 @@
               "title": "Legal reading,",
               "highlight": "made human.",
               "description": "Short, plain-language articles from our editorial desk.",
-              "image": "/images/misc/books.jpg",
+              "image": "/images/misc/books.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3433,7 +3433,7 @@
               "title": "Start with a",
               "highlight": "conversation.",
               "description": "Three short steps. No obligation.",
-              "image": "/images/misc/consult.jpg",
+              "image": "/images/misc/consult.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3450,7 +3450,7 @@
               "title": "Frequently asked",
               "highlight": "questions.",
               "description": "Quick answers about how LexJustisworks.",
-              "image": "/images/misc/writing.jpg",
+              "image": "/images/misc/writing.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3467,7 +3467,7 @@
               "title": "We are here",
               "highlight": "to listen.",
               "description": "Call, write or visit — whichever feels easiest.",
-              "image": "/images/misc/office.jpg",
+              "image": "/images/misc/office.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3484,7 +3484,7 @@
               "title": "Privacy",
               "highlight": "Policy.",
               "description": "How we handle personal information.",
-              "image": "/images/misc/paperwork.jpg",
+              "image": "/images/misc/paperwork.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3501,7 +3501,7 @@
               "title": "Terms &",
               "highlight": "Conditions.",
               "description": "The rules for using this website.",
-              "image": "/images/misc/desk.jpg",
+              "image": "/images/misc/desk.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3518,7 +3518,7 @@
               "title": "Legal",
               "highlight": "Disclaimer.",
               "description": "Important limits on the information we publish.",
-              "image": "/images/about/about-3.jpg",
+              "image": "/images/about/about-3.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3534,7 +3534,7 @@
               "eyebrow": "Practice Area",
               "title": "",
               "description": "",
-              "image": "/images/hero/hero-2.jpg",
+              "image": "/images/hero/hero-2.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3550,7 +3550,7 @@
               "eyebrow": "Article",
               "title": "",
               "description": "",
-              "image": "/images/misc/books.jpg",
+              "image": "/images/misc/books.webp",
               "breadcrumbs": [
                 {
                   "label": "Home",
@@ -3574,7 +3574,7 @@
                   "shortTitle": "Criminal",
                   "category": "Individuals",
                   "icon": "Gavel",
-                  "image": "/images/services/criminal.jpg",
+                  "image": "/images/services/criminal.webp",
                   "number": "01",
                   "excerpt": "Guidance from first questioning through bail, trial and appeal.",
                   "tagline": "Your rights matter most when the stakes are highest.",
@@ -3658,7 +3658,7 @@
                   "shortTitle": "Civil",
                   "category": "Disputes",
                   "icon": "Landmark",
-                  "image": "/images/services/civil.jpg",
+                  "image": "/images/services/civil.webp",
                   "number": "02",
                   "excerpt": "Claims, recovery, injunctions and everyday civil disputes.",
                   "tagline": "Resolve private disputes with a clear plan.",
@@ -3742,7 +3742,7 @@
                   "shortTitle": "Family",
                   "category": "Individuals",
                   "icon": "Heart",
-                  "image": "/images/services/family.jpg",
+                  "image": "/images/services/family.webp",
                   "number": "03",
                   "excerpt": "Sensitive support for separation, custody, support and protection.",
                   "tagline": "Steady guidance through life's most personal changes.",
@@ -3826,7 +3826,7 @@
                   "shortTitle": "Corporate",
                   "category": "Business",
                   "icon": "Building2",
-                  "image": "/images/services/corporate.jpg",
+                  "image": "/images/services/corporate.webp",
                   "number": "04",
                   "excerpt": "Formation, governance, compliance and commercial transactions.",
                   "tagline": "Legal structure that lets a business grow with confidence.",
@@ -3910,7 +3910,7 @@
                   "shortTitle": "Property",
                   "category": "Individuals",
                   "icon": "House",
-                  "image": "/images/services/property.jpg",
+                  "image": "/images/services/property.webp",
                   "number": "05",
                   "excerpt": "Title checks, sale deeds, tenancy and property disputes.",
                   "tagline": "Protect what may be your largest investment.",
@@ -3994,7 +3994,7 @@
                   "shortTitle": "Cyber",
                   "category": "Business",
                   "icon": "ShieldCheck",
-                  "image": "/images/services/cyber.jpg",
+                  "image": "/images/services/cyber.webp",
                   "number": "06",
                   "excerpt": "Online fraud, data protection, harassment and digital evidence.",
                   "tagline": "The law, applied to a digital world.",
@@ -4078,7 +4078,7 @@
                   "shortTitle": "Consumer",
                   "category": "Individuals",
                   "icon": "ShoppingBag",
-                  "image": "/images/services/consumer.jpg",
+                  "image": "/images/services/consumer.webp",
                   "number": "07",
                   "excerpt": "Defective goods, unfair practices and service complaints.",
                   "tagline": "Fair dealing is your right, not a favour.",
@@ -4162,7 +4162,7 @@
                   "shortTitle": "Employment",
                   "category": "Business",
                   "icon": "Briefcase",
-                  "image": "/images/services/employment.jpg",
+                  "image": "/images/services/employment.webp",
                   "number": "08",
                   "excerpt": "Contracts, termination, workplace rights and policies.",
                   "tagline": "Fair work, for employees and employers alike.",
@@ -4246,7 +4246,7 @@
                   "shortTitle": "Immigration",
                   "category": "Individuals",
                   "icon": "Plane",
-                  "image": "/images/services/immigration.jpg",
+                  "image": "/images/services/immigration.webp",
                   "number": "09",
                   "excerpt": "Visas, residence, citizenship and family reunification.",
                   "tagline": "Move across borders with fewer surprises.",
@@ -4330,7 +4330,7 @@
                   "shortTitle": "IP",
                   "category": "Business",
                   "icon": "Lightbulb",
-                  "image": "/images/services/ip.jpg",
+                  "image": "/images/services/ip.webp",
                   "number": "10",
                   "excerpt": "Trademarks, copyright, designs, licensing and enforcement.",
                   "tagline": "Protect the ideas that make you different.",
@@ -4414,7 +4414,7 @@
                   "shortTitle": "ADR",
                   "category": "Disputes",
                   "icon": "Handshake",
-                  "image": "/images/services/dispute.jpg",
+                  "image": "/images/services/dispute.webp",
                   "number": "11",
                   "excerpt": "Negotiation, mediation, arbitration and litigation strategy.",
                   "tagline": "The right forum can save years.",
@@ -4504,7 +4504,7 @@
                   "slug": "daniel-okafor",
                   "name": "Daniel Okafor",
                   "role": "Criminal Defence Counsel",
-                  "image": "/images/lawyers/lawyer-1.jpg",
+                  "image": "/images/lawyers/lawyer-1.webp",
                   "practiceAreas": [
                     "Criminal Law",
                     "Employment Law",
@@ -4560,7 +4560,7 @@
                   "slug": "amelia-hart",
                   "name": "Amelia Hart",
                   "role": "Civil & Commercial Counsel",
-                  "image": "/images/lawyers/lawyer-2.jpg",
+                  "image": "/images/lawyers/lawyer-2.webp",
                   "practiceAreas": [
                     "Civil Law",
                     "Consumer Protection",
@@ -4617,7 +4617,7 @@
                   "slug": "marcus-lindqvist",
                   "name": "Marcus Lindqvist",
                   "role": "Corporate & IP Counsel",
-                  "image": "/images/lawyers/lawyer-3.jpg",
+                  "image": "/images/lawyers/lawyer-3.webp",
                   "practiceAreas": [
                     "Corporate Law",
                     "Intellectual Property Law",
@@ -4675,7 +4675,7 @@
                   "slug": "priya-raman",
                   "name": "Priya Raman",
                   "role": "Property & Family Counsel",
-                  "image": "/images/lawyers/lawyer-4.jpg",
+                  "image": "/images/lawyers/lawyer-4.webp",
                   "practiceAreas": [
                     "Property Law",
                     "Family Law",
@@ -4733,7 +4733,7 @@
                   "slug": "rohan-mehta",
                   "name": "Rohan Mehta",
                   "role": "Cyber & Technology Counsel",
-                  "image": "/images/lawyers/lawyer-5.jpg",
+                  "image": "/images/lawyers/lawyer-5.webp",
                   "practiceAreas": [
                     "Cyber Law",
                     "Criminal Law",
@@ -4790,7 +4790,7 @@
                   "slug": "sofia-delgado",
                   "name": "Sofia Delgado",
                   "role": "Family & Employment Counsel",
-                  "image": "/images/lawyers/lawyer-6.jpg",
+                  "image": "/images/lawyers/lawyer-6.webp",
                   "practiceAreas": [
                     "Family Law",
                     "Employment Law",
@@ -4855,7 +4855,7 @@
                   "slug": "your-rights-during-police-questioning",
                   "title": "Your Rights During Police Questioning",
                   "category": "Criminal",
-                  "image": "/images/articles/article-1.jpg",
+                  "image": "/images/articles/article-1.webp",
                   "date": "2026-11-28",
                   "readTime": 6,
                   "author": "LexJustisEditorial",
@@ -4912,7 +4912,7 @@
                   "slug": "how-to-read-a-contract-before-you-sign",
                   "title": "How to Read a Contract Before You Sign",
                   "category": "Contracts",
-                  "image": "/images/articles/article-3.jpg",
+                  "image": "/images/articles/article-3.webp",
                   "date": "2026-11-12",
                   "readTime": 7,
                   "author": "LexJustisEditorial",
@@ -4969,7 +4969,7 @@
                   "slug": "received-a-legal-notice-what-next",
                   "title": "Received a Legal Notice? What Comes Next",
                   "category": "Notices",
-                  "image": "/images/articles/article-2.jpg",
+                  "image": "/images/articles/article-2.webp",
                   "date": "2026-10-30",
                   "readTime": 5,
                   "author": "LexJustisEditorial",
@@ -5021,7 +5021,7 @@
                   "slug": "protecting-yourself-from-online-fraud",
                   "title": "Protecting Yourself From Online Fraud",
                   "category": "Cyber",
-                  "image": "/images/articles/article-4.jpg",
+                  "image": "/images/articles/article-4.webp",
                   "date": "2026-10-14",
                   "readTime": 6,
                   "author": "LexJustisEditorial",
@@ -5069,7 +5069,7 @@
                   "slug": "a-checklist-for-buying-property",
                   "title": "A Calm Checklist for Buying Property",
                   "category": "Property",
-                  "image": "/images/articles/article-5.jpg",
+                  "image": "/images/articles/article-5.webp",
                   "date": "2026-09-26",
                   "readTime": 8,
                   "author": "LexJustisEditorial",
@@ -5122,7 +5122,7 @@
                   "slug": "know-your-workplace-rights",
                   "title": "Know Your Workplace Rights",
                   "category": "Employment",
-                  "image": "/images/articles/article-6.jpg",
+                  "image": "/images/articles/article-6.webp",
                   "date": "2026-09-08",
                   "readTime": 5,
                   "author": "LexJustisEditorial",
@@ -5181,7 +5181,7 @@
                   "matter": "Family settlement",
                   "category": "Family Law",
                   "rating": 5,
-                  "image": "/images/services/family.jpg",
+                  "image": "/images/services/family.webp",
                   "featured": true
                 },
                 {
@@ -5191,7 +5191,7 @@
                   "matter": "Partnership agreement",
                   "category": "Corporate Law",
                   "rating": 5,
-                  "image": "/images/services/corporate.jpg",
+                  "image": "/images/services/corporate.webp",
                   "featured": true
                 },
                 {
@@ -5201,7 +5201,7 @@
                   "matter": "Online fraud complaint",
                   "category": "Cyber Law",
                   "rating": 5,
-                  "image": "/images/services/cyber.jpg",
+                  "image": "/images/services/cyber.webp",
                   "featured": true
                 },
                 {
@@ -5211,7 +5211,7 @@
                   "matter": "Property purchase",
                   "category": "Property Law",
                   "rating": 5,
-                  "image": "/images/services/property.jpg",
+                  "image": "/images/services/property.webp",
                   "featured": false
                 },
                 {
@@ -5221,7 +5221,7 @@
                   "matter": "Bail hearing support",
                   "category": "Criminal Law",
                   "rating": 5,
-                  "image": "/images/services/criminal.jpg",
+                  "image": "/images/services/criminal.webp",
                   "featured": false
                 },
                 {
@@ -5231,7 +5231,7 @@
                   "matter": "Unpaid invoice dispute",
                   "category": "Dispute Resolution",
                   "rating": 5,
-                  "image": "/images/services/dispute.jpg",
+                  "image": "/images/services/dispute.webp",
                   "featured": false
                 },
                 {
@@ -5241,7 +5241,7 @@
                   "matter": "Work visa application",
                   "category": "Immigration Law",
                   "rating": 5,
-                  "image": "/images/services/immigration.jpg",
+                  "image": "/images/services/immigration.webp",
                   "featured": false
                 },
                 {
@@ -5251,7 +5251,7 @@
                   "matter": "Wrongful termination",
                   "category": "Employment Law",
                   "rating": 5,
-                  "image": "/images/services/employment.jpg",
+                  "image": "/images/services/employment.webp",
                   "featured": false
                 },
                 {
@@ -5261,7 +5261,7 @@
                   "matter": "Trademark filing",
                   "category": "Intellectual Property",
                   "rating": 5,
-                  "image": "/images/services/ip.jpg",
+                  "image": "/images/services/ip.webp",
                   "featured": false
                 }
               ]
