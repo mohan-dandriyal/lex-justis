@@ -35,7 +35,7 @@ export default function ContactPageSection({ data }: { data: ContactPageData }) 
         <div className="mt-20 grid gap-12 lg:grid-cols-[1.2fr_1fr]">
           <div>
             <span className="eyebrow">{data.eyebrow}</span>
-            <h2 className="mt-4 mb-10 text-4xl text-wine lg:text-6xl">
+            <h2 className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] mt-4 mb-10 text-wine">
               {data.title} <span className="text-highlight">{data.highlight}</span>
             </h2>
             <EnquiryForm data={common.Forms.contact} showHeading={false} />

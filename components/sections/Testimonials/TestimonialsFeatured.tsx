@@ -60,7 +60,7 @@ export default function TestimonialsFeatured({ data, items }: { data: Testimonia
                     <Star key={i} className="h-5 w-5 fill-current" aria-hidden="true" />
                   ))}
                 </div>
-                <blockquote className="mt-8 font-serif text-3xl leading-snug text-wine italic sm:text-4xl lg:text-[2.75rem]">“{current.quote}”</blockquote>
+                <blockquote className="mt-8 font-serif text-3xl leading-snug text-wine italic sm:text-4xl lg:text-[1.75rem]">“{current.quote}”</blockquote>
                 <figcaption className="mt-10 flex items-center gap-5">
                   <span className="h-px w-12 bg-gold" aria-hidden="true" />
                   <span>

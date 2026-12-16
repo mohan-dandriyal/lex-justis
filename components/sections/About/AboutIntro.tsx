@@ -8,7 +8,7 @@ export default function AboutIntro({ data }: { data: AboutIntroData }) {
     <section className="section-y bg-cream">
       <div className="container-site">
         <Reveal>
-          <p className="max-w-5xl font-serif text-4xl leading-[1.15] text-wine sm:text-5xl lg:text-[4.2rem]">
+          <p className="max-w-5xl font-serif text-3xl leading-[1.15] text-wine sm:text-5xl lg:text-[4.2rem]">
             {data.statement} <span className="text-highlight">{data.highlight}</span>
           </p>
         </Reveal>
@@ -17,7 +17,7 @@ export default function AboutIntro({ data }: { data: AboutIntroData }) {
           {data.columns.map((c, i) => (
             <Reveal key={c.title} delay={i * 0.1}>
               <p className="font-serif text-lg text-gold italic">{String(i + 1).padStart(2, "0")}</p>
-              <h3 className="mt-3 text-3xl text-wine">{c.title}</h3>
+              <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] mt-3 text-wine">{c.title}</h3>
               <p className="mt-3 text-sm leading-relaxed text-muted">{c.text}</p>
             </Reveal>
           ))}

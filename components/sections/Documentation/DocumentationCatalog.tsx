@@ -54,7 +54,7 @@ export default function DocumentationCatalog({ data }: { data: DocumentationCata
                     <span className="absolute top-0 right-8 h-12 w-px bg-gold transition-all duration-500 group-hover:h-20" />
                     <span className="font-serif text-sm text-gold italic">No. {String(i + 1).padStart(2, "0")}</span>
                     <div>
-                      <h3 className="text-3xl text-wine">{d.title}</h3>
+                      <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] text-wine">{d.title}</h3>
                       <p className="mt-2 text-sm text-muted">{d.text}</p>
                       <p className="mt-5 inline-flex items-center gap-2 bg-white px-3 py-1.5 text-xs font-semibold text-wine">
                         <Clock className="h-3.5 w-3.5 text-gold" /> {d.turnaround}

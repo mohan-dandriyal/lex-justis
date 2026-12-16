@@ -30,7 +30,7 @@ export default function HomeArticles({ data, articles }: { data: HomeArticlesDat
               <p className="mt-6 text-xs tracking-widest text-muted uppercase">
                 {formatDate(featured.date)} · {featured.readTime} {ui.minRead}
               </p>
-              <h3 className="mt-3 text-4xl text-wine transition-colors group-hover:text-gold lg:text-5xl">{featured.title}</h3>
+              <h3 className="mt-3 text-lg sm:text-4xl text-wine transition-colors group-hover:text-gold lg:text-5xl">{featured.title}</h3>
               <p className="mt-4 max-w-xl text-muted">{featured.excerpt}</p>
             </Link>
           </Reveal>
@@ -44,7 +44,7 @@ export default function HomeArticles({ data, articles }: { data: HomeArticlesDat
                   </div>
                   <div className="flex flex-col justify-center">
                     <p className="text-xs font-bold tracking-widest text-gold uppercase">{a.category}</p>
-                    <h3 className="mt-2 text-2xl text-wine transition-colors group-hover:text-gold">{a.title}</h3>
+                    <h3 className="mt-2 text-lg md:text-2xl text-wine transition-colors group-hover:text-gold">{a.title}</h3>
                     <p className="mt-3 flex items-center gap-2 text-xs text-muted">
                       {formatDate(a.date)} <ArrowUpRight className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-100" />
                     </p>

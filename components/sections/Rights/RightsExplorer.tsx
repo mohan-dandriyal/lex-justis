@@ -60,7 +60,7 @@ export default function RightsExplorer({ data }: { data: RightsExplorerData }) {
                     <span className="absolute top-5 left-5 bg-wine px-4 py-2 font-serif text-xl text-gold-light italic">{String(i + 1).padStart(2, "0")}</span>
                   </div>
                   <div className="p-8 lg:p-12">
-                    <h2 className="text-4xl text-wine">{g.title}</h2>
+                    <h2 className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] text-wine">{g.title}</h2>
                     <p className="mt-2 text-muted">{g.summary}</p>
                     <ul className="mt-6 space-y-3">
                       {g.rights.map((r) => (

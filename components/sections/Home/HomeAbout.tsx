@@ -34,7 +34,7 @@ export default function HomeAbout({ data }: { data: HomeAboutData }) {
             <span className="eyebrow">{data.eyebrow}</span>
           </Reveal>
           <Reveal delay={0.1}>
-            <h2 className="mt-5 text-4xl text-wine sm:text-5xl lg:text-6xl">
+            <h2 className="mt-5 text-2xl text-wine sm:text-5xl lg:text-6xl">
               {data.title} <span className="text-highlight">{data.highlight}</span>
             </h2>
           </Reveal>

@@ -36,7 +36,7 @@ export default function HomeHero({ data }: { data: HomeHeroData }) {
           <motion.p {...rise(0.05)} className="eyebrow">
             {data.eyebrow}
           </motion.p>
-          <h1 className="mt-6 text-5xl leading-[1.05] sm:text-6xl xl:text-[4.75rem]">
+          <h1 className="mt-6 text-3xl leading-[1.05] sm:text-6xl xl:text-[4.75rem]">
             <span className="block overflow-hidden pb-1">
               <motion.span className="block" initial={{ y: "110%" }} animate={{ y: 0 }} transition={{ duration: 1, delay: 0.1, ease }}>
                 {data.title}
@@ -53,12 +53,12 @@ export default function HomeHero({ data }: { data: HomeHeroData }) {
           </motion.p>
 
           <motion.div {...rise(0.45)} className="mt-10 flex flex-wrap items-center gap-x-10 gap-y-6">
-            <Button href={data.primary.url}>{data.primary.label}</Button>
-            <a href={tel} className="group flex items-center gap-4" aria-label={`${data.phone.label}: ${data.phone.number}`}>
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-white text-wine transition-colors group-hover:bg-gold group-hover:text-white">
+            {/* <Button href={data.primary.url}>{data.primary.label}</Button> */}
+            <a href={tel} className="group flex items-center gap-2" aria-label={`${data.phone.label}: ${data.phone.number}`}>
+              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-wine transition-colors group-hover:bg-gold group-hover:text-white">
                 <Phone className="h-5 w-5" />
               </span>
-              <span className="h-px w-6 bg-white/50" aria-hidden="true" />
+              <span className="h-px w-3 bg-white/50" aria-hidden="true" />
               <span className="text-base font-medium">{data.phone.number}</span>
             </a>
           </motion.div>
@@ -67,7 +67,7 @@ export default function HomeHero({ data }: { data: HomeHeroData }) {
           <motion.div {...rise(0.6)} className="mt-8 flex items-end justify-between gap-8 lg:mt-20">
             <div className="flex items-end gap-6">
               <div className="relative h-36 w-28 overflow-hidden bg-wine sm:h-44 sm:w-36">
-                <Image src={data.stat.image} alt={data.stat.imageAlt} fill sizes="144px" className="object-cover object-top" />
+                <Image src={data.stat.image} alt={data.stat.imageAlt} fill unoptimized className="object-cover object-top" />
               </div>
               <div className="pb-2">
                 <p className="font-serif text-5xl text-gold-light">
@@ -95,7 +95,7 @@ export default function HomeHero({ data }: { data: HomeHeroData }) {
           {/* Story */}
           <motion.div {...rise(0.75)} className="mt-8 max-w-md lg:mt-16">
             <div className="flex items-center gap-5">
-              <p className="font-serif text-3xl">{data.story.title}</p>
+              <p className="font-serif text-xl sm:text-3xl">{data.story.title}</p>
               <span className="h-px w-24 bg-gold" aria-hidden="true" />
             </div>
             <p className="mt-4 text-sm leading-relaxed text-white/60">{data.story.text}</p>
@@ -114,7 +114,7 @@ export default function HomeHero({ data }: { data: HomeHeroData }) {
         >
           <motion.div style={{ y: imageY }} className="absolute -inset-y-[6%] inset-x-0">
             <motion.div className="absolute inset-0" initial={{ scale: 1.2 }} animate={{ scale: 1 }} transition={{ duration: 2.2, ease }}>
-              <Image src={data.image} alt={data.imageAlt} fill priority sizes="(min-width:1024px) 45vw, 100vw" className="object-cover" style={{ objectPosition: data.imagePosition }} />
+              <Image src={data.image} alt={data.imageAlt} fill preload unoptimized className="object-contain" style={{ objectPosition: data.imagePosition }} />
             </motion.div>
           </motion.div>
           <div className="absolute inset-0 bg-gradient-to-t from-wine-deep via-wine/20 to-wine/30" aria-hidden="true" />

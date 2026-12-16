@@ -45,7 +45,7 @@ export default function LawyerProfile({ lawyer, settings, others }: Props) {
             </Reveal>
 
             <Reveal>
-              <h2 className="text-4xl text-wine">{settings.practiceLabel}</h2>
+              <h2 className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] text-wine">{settings.practiceLabel}</h2>
               <ul className="mt-6 flex flex-wrap gap-3">
                 {lawyer.practiceAreas.map((a) => (
                   <li key={a} className="border border-wine/15 px-5 py-2.5 text-sm font-semibold text-wine">
@@ -65,12 +65,12 @@ export default function LawyerProfile({ lawyer, settings, others }: Props) {
             </Reveal>
 
             <Reveal>
-              <h2 className="text-4xl text-wine">{settings.approachTitle}</h2>
+              <h2 className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] text-wine">{settings.approachTitle}</h2>
               <div className="mt-6 grid gap-5 md:grid-cols-3">
                 {lawyer.approach.map((a) => (
                   <div key={a.title} className="bg-wine p-7 text-white">
                     <Icon name={a.icon} className="h-7 w-7 text-gold-light" />
-                    <h3 className="mt-6 text-2xl">{a.title}</h3>
+                    <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] mt-6">{a.title}</h3>
                     <p className="mt-2 text-sm text-white/65">{a.text}</p>
                   </div>
                 ))}
@@ -78,7 +78,7 @@ export default function LawyerProfile({ lawyer, settings, others }: Props) {
             </Reveal>
 
             <Reveal>
-              <h2 className="text-4xl text-wine">{settings.educationTitle}</h2>
+              <h2 className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] text-wine">{settings.educationTitle}</h2>
               <ul className="mt-6 divide-y divide-wine/10 border-y border-wine/10">
                 {lawyer.education.map((e) => (
                   <li key={e.title} className="flex items-start gap-4 py-5">

@@ -35,7 +35,7 @@ export default function ContractsLibrary({ data }: { data: ContractsLibraryData 
                   <span className="flex h-14 w-14 items-center justify-center bg-white text-gold transition-colors group-hover:bg-wine group-hover:text-gold-light">
                     <Icon name={c.icon} className="h-6 w-6" />
                   </span>
-                  <h3 className="text-3xl text-wine">{c.title}</h3>
+                  <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] text-wine">{c.title}</h3>
                   <p className="col-span-2 text-sm text-muted sm:col-span-1">{c.text}</p>
                   <span className="hidden text-xs font-bold tracking-[0.18em] text-gold uppercase sm:block">{c.type}</span>
                 </div>

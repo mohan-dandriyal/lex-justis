@@ -1193,10 +1193,6 @@
                   "component": "JusticeBridgeTestimonialsPageBanner1"
                 },
                 {
-                  "key": "TestimonialsFeatured",
-                  "component": "JusticeBridgeTestimonialsFeatured1"
-                },
-                {
                   "key": "TestimonialsWall",
                   "component": "JusticeBridgeTestimonialsWall1"
                 },
@@ -1241,7 +1237,7 @@
               "title": "Safeguarding justice,",
               "highlight": "solving issues.",
               "text": "Legal help, documentation and education — explained clearly, delivered with care.",
-              "image": "/images/hero/hero-1.webp",
+              "image": "/images/hero/home-hero.webp",
               "imageAlt": "Bronze statue of Lady Justice holding the scales",
               "imagePosition": "72% 35%",
               "primary": {
@@ -5181,7 +5177,7 @@
                   "matter": "Family settlement",
                   "category": "Family Law",
                   "rating": 5,
-                  "image": "/images/services/family.webp",
+                  "image": "/images/testimonials/t1.webp",
                   "featured": true
                 },
                 {
@@ -5191,7 +5187,7 @@
                   "matter": "Partnership agreement",
                   "category": "Corporate Law",
                   "rating": 5,
-                  "image": "/images/services/corporate.webp",
+                  "image": "/images/testimonials/t2.webp",
                   "featured": true
                 },
                 {
@@ -5201,7 +5197,7 @@
                   "matter": "Online fraud complaint",
                   "category": "Cyber Law",
                   "rating": 5,
-                  "image": "/images/services/cyber.webp",
+                  "image": "/images/testimonials/t3.webp",
                   "featured": true
                 },
                 {
@@ -5211,7 +5207,7 @@
                   "matter": "Property purchase",
                   "category": "Property Law",
                   "rating": 5,
-                  "image": "/images/services/property.webp",
+                  "image": "/images/testimonials/t4.webp",
                   "featured": false
                 },
                 {
@@ -5221,7 +5217,7 @@
                   "matter": "Bail hearing support",
                   "category": "Criminal Law",
                   "rating": 5,
-                  "image": "/images/services/criminal.webp",
+                  "image": "/images/testimonials/t5.webp",
                   "featured": false
                 },
                 {
@@ -5231,7 +5227,7 @@
                   "matter": "Unpaid invoice dispute",
                   "category": "Dispute Resolution",
                   "rating": 5,
-                  "image": "/images/services/dispute.webp",
+                  "image": "/images/testimonials/t6.webp",
                   "featured": false
                 },
                 {
@@ -5241,7 +5237,7 @@
                   "matter": "Work visa application",
                   "category": "Immigration Law",
                   "rating": 5,
-                  "image": "/images/services/immigration.webp",
+                  "image": "/images/testimonials/t7.webp",
                   "featured": false
                 },
                 {
@@ -5251,7 +5247,7 @@
                   "matter": "Wrongful termination",
                   "category": "Employment Law",
                   "rating": 5,
-                  "image": "/images/services/employment.webp",
+                  "image": "/images/testimonials/t8.webp",
                   "featured": false
                 },
                 {
@@ -5261,7 +5257,7 @@
                   "matter": "Trademark filing",
                   "category": "Intellectual Property",
                   "rating": 5,
-                  "image": "/images/services/ip.webp",
+                  "image": "/images/testimonials/t9.webp",
                   "featured": false
                 }
               ]

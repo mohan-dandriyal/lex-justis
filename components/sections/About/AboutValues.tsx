@@ -21,7 +21,7 @@ export default function AboutValues({ data }: { data: AboutValuesData }) {
                 <span className="flex h-14 w-14 items-center justify-center rounded-full border border-gold text-gold-light">
                   <Icon name={v.icon} className="h-6 w-6" />
                 </span>
-                <h3 className="mt-6 text-4xl">{v.title}</h3>
+                <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] mt-6">{v.title}</h3>
                 <p className="mt-3 max-h-0 overflow-hidden text-white/70 opacity-0 transition-all duration-700 group-hover:max-h-24 group-hover:opacity-100">{v.text}</p>
               </div>
             </StaggerItem>

@@ -36,7 +36,7 @@ export default function HomeServices({ data, services }: { data: HomeServicesDat
                   <Icon name={s.icon} className="h-10 w-10 text-gold-light transition-transform duration-500 group-hover:-translate-y-1" strokeWidth={1.2} />
                   <span className="font-serif text-lg text-white/25 italic">{s.number}</span>
                 </div>
-                <h3 className="mt-8 text-3xl lg:text-[2.1rem]">{s.title}</h3>
+                <h3 className="mt-8 text-xl lg:text-[2.1rem]">{s.title}</h3>
                 <p className="mt-4 flex-1 text-[0.95rem] leading-relaxed text-white/70">{s.excerpt}</p>
                 <span className="mt-8 inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] text-gold-light uppercase">
                   {data.learnMore}

@@ -14,7 +14,7 @@ export default function JurisdictionTypes({ data }: { data: JurisdictionTypesDat
           {data.types.map((t) => (
             <StaggerItem key={t.title} className="group bg-wine-deep/85 p-8 backdrop-blur transition-colors duration-500 hover:bg-gold lg:min-h-[300px]">
               <Icon name={t.icon} className="h-8 w-8 text-gold-light group-hover:text-white" />
-              <h3 className="mt-16 text-3xl">{t.title}</h3>
+              <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] mt-16">{t.title}</h3>
               <p className="mt-3 text-sm text-white/65 group-hover:text-white/90">{t.text}</p>
             </StaggerItem>
           ))}

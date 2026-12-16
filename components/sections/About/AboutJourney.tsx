@@ -20,7 +20,7 @@ function Card({ item, index, total, progress }: { item: JourneyStep; index: numb
         <motion.span style={{ opacity: shade }} className="pointer-events-none absolute inset-0 bg-wine" aria-hidden="true" />
         <div className="relative flex h-full flex-col justify-between">
           <div className="flex items-start justify-between gap-6">
-            <h3 className="text-3xl text-wine lg:text-4xl">{item.title}</h3>
+            <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] text-wine">{item.title}</h3>
             <span className="font-serif text-6xl leading-none text-gold/30 italic lg:text-7xl">{item.label}</span>
           </div>
           <div className="flex items-end justify-between gap-6">

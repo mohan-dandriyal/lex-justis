@@ -28,7 +28,7 @@ export default function CourtsHierarchy({ data }: { data: CourtsHierarchyData })
                 <div className="grid items-center gap-4 p-6 md:grid-cols-[120px_1fr_auto] md:p-8">
                   <span className={`text-xs font-bold tracking-[0.2em] uppercase ${dark ? "text-gold-light" : "text-gold"}`}>{t.level}</span>
                   <div>
-                    <h3 className="text-3xl">{t.title}</h3>
+                    <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere]">{t.title}</h3>
                     <p className={`mt-1 text-sm ${dark ? "text-white/65" : "text-muted"}`}>{t.text}</p>
                   </div>
                   <ul className="flex flex-wrap gap-2">

@@ -31,7 +31,7 @@ export default function ArticlesList({ data, articles }: { data: ArticlesListDat
               <p className="text-xs tracking-widest text-white/60 uppercase">
                 {featured.category} · {formatDate(featured.date)} · {featured.readTime} {ui.minRead}
               </p>
-              <h2 className="mt-4 text-4xl transition-colors group-hover:text-gold-light lg:text-6xl">{featured.title}</h2>
+              <h2 className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] mt-4 transition-colors group-hover:text-gold-light">{featured.title}</h2>
               <p className="mt-5 text-white/70">{featured.excerpt}</p>
               <span className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-gold-light">
                 {ui.readMore} <ArrowUpRight className="h-4 w-4" />
@@ -43,7 +43,7 @@ export default function ArticlesList({ data, articles }: { data: ArticlesListDat
         <div className="mt-20 flex flex-col justify-between gap-6 border-b border-wine/10 pb-6 lg:flex-row lg:items-end">
           <div>
             <span className="eyebrow">{data.eyebrow}</span>
-            <h2 className="mt-4 text-4xl text-wine lg:text-5xl">
+            <h2 className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] mt-4 text-wine">
               {data.title} <span className="text-highlight">{data.highlight}</span>
             </h2>
           </div>
@@ -76,7 +76,7 @@ export default function ArticlesList({ data, articles }: { data: ArticlesListDat
                     <span className="h-px w-6 bg-wine/20" />
                     {formatDate(a.date)}
                   </p>
-                  <h3 className="mt-3 text-3xl text-wine transition-colors group-hover:text-gold">{a.title}</h3>
+                  <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] mt-3 text-wine transition-colors group-hover:text-gold">{a.title}</h3>
                   <p className="mt-2 text-sm text-muted">{a.excerpt}</p>
                 </Link>
               </motion.li>

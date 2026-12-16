@@ -35,7 +35,7 @@ export default function HomeResources({ data }: { data: HomeResourcesData }) {
                   <Icon name={tile.icon} className="h-6 w-6" />
                 </span>
                 <span className="relative">
-                  <span className={`block font-serif ${i === 0 ? "text-5xl" : "text-3xl"}`}>{tile.title}</span>
+                  <span className={`block font-serif ${i === 0 ? "md:text-5xl text-xl" : "text-2xl"}`}>{tile.title}</span>
                   <span className="mt-2 flex items-center justify-between gap-4 text-sm opacity-75">
                     {tile.text}
                     <ArrowUpRight className="h-5 w-5 shrink-0 transition-transform duration-500 group-hover:rotate-45" />

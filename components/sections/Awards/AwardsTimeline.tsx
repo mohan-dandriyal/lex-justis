@@ -45,7 +45,7 @@ export default function AwardsTimeline({ data }: { data: AwardsTimelineData }) {
                   className={`lg:text-right ${right ? "lg:order-2 lg:text-left" : ""}`}
                 >
                   <p className="font-serif text-6xl leading-none text-gold italic lg:text-7xl">{item.year}</p>
-                  <h3 className="mt-4 text-3xl text-wine">{item.title}</h3>
+                  <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] mt-4 text-wine">{item.title}</h3>
                   <p className={`mt-3 max-w-sm text-muted ${right ? "" : "lg:ml-auto"}`}>{item.text}</p>
                 </motion.div>
 

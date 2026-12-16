@@ -2,20 +2,12 @@
 
 import { useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Quote, Star } from "lucide-react";
+import Image from "next/image";
+import { Star } from "lucide-react";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { ui } from "@/data/content";
 import type { TestimonialItem, TestimonialsWallData } from "@/types/section";
 
-const initials = (name: string) =>
-  name
-    .split(/[\s&]+/)
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((w) => w[0])
-    .join("");
-
-/** Masonry wall of testimonial cards with a practice-area filter. */
 export default function TestimonialsWall({ data, items }: { data: TestimonialsWallData; items: TestimonialItem[] }) {
   const categories = useMemo(() => [ui.allLabel, ...Array.from(new Set(items.map((t) => t.category)))], [items]);
   const [active, setActive] = useState(ui.allLabel);
@@ -41,7 +33,7 @@ export default function TestimonialsWall({ data, items }: { data: TestimonialsWa
           </div>
         </div>
 
-        <motion.ul layout className="mt-14 columns-1 gap-6 md:columns-2 lg:columns-3">
+        <motion.ul layout className="mt-10 grid gap-6 lg:grid-cols-2">
           <AnimatePresence mode="popLayout">
             {shown.map((t, i) => (
               <motion.li
@@ -51,27 +43,24 @@ export default function TestimonialsWall({ data, items }: { data: TestimonialsWa
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.95 }}
                 transition={{ duration: 0.5, delay: i * 0.04 }}
-                className="group mb-6 break-inside-avoid"
+                className="min-w-0"
               >
-                <figure className={`relative border p-8 transition-all duration-500 hover:-translate-y-1 hover:shadow-xl hover:shadow-wine/10 ${i % 4 === 1 ? "border-wine bg-wine text-white" : "border-wine/10 bg-white text-ink"}`}>
-                  <div className="flex items-center justify-between">
-                    <Quote className={`h-8 w-8 ${i % 4 === 1 ? "text-gold-light" : "text-gold"}`} aria-hidden="true" />
-                    <span className={`text-[0.6rem] font-bold tracking-[0.2em] uppercase ${i % 4 === 1 ? "text-white/50" : "text-muted"}`}>{data.sampleLabel}</span>
+                <figure className="grid h-full grid-cols-[36%_1fr] grid-rows-[1fr_auto] gap-x-4 rounded-xl border border-wine/10 bg-white p-2.5 shadow-sm sm:grid-cols-[42%_1fr] sm:gap-x-6 sm:p-3">
+                  <div className="relative row-span-2 aspect-[2/3] w-full self-center overflow-hidden rounded-lg bg-cream-dark">
+                    <Image src={t.image} alt="" fill sizes="(min-width: 1366px) 260px, (min-width: 1024px) 20vw, 42vw" className="object-cover object-top" />
                   </div>
-                  <blockquote className={`mt-6 font-serif text-xl leading-relaxed ${i % 4 === 1 ? "text-white" : "text-wine"}`}>{t.quote}</blockquote>
-                  <div className="mt-6 flex gap-0.5 text-gold" aria-label={`${t.rating} out of 5`}>
-                    {Array.from({ length: t.rating }, (_, s) => (
-                      <Star key={s} className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
-                    ))}
-                  </div>
-                  <figcaption className={`mt-6 flex items-center gap-4 border-t pt-6 ${i % 4 === 1 ? "border-white/15" : "border-wine/10"}`}>
-                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gold font-serif text-lg text-white">{initials(t.name)}</span>
-                    <span>
-                      <span className="block font-semibold">{t.name}</span>
-                      <span className={`block text-xs ${i % 4 === 1 ? "text-white/60" : "text-muted"}`}>
-                        {t.matter} · {t.category}
-                      </span>
+                  <blockquote className="pt-3 pr-1 text-base leading-snug font-medium text-ink sm:pr-4 sm:text-xl">
+                    <span aria-hidden="true" className="block h-8 font-serif text-6xl leading-none text-wine">&ldquo;</span>
+                    {t.quote}
+                  </blockquote>
+                  <figcaption className="pt-6 pr-1 pb-3">
+                    <span className="mb-2 flex gap-0.5 text-gold" role="img" aria-label={`${t.rating} out of 5`}>
+                      {Array.from({ length: t.rating }, (_, s) => (
+                        <Star key={s} className="size-3.5 fill-current" aria-hidden="true" />
+                      ))}
                     </span>
+                    <span className="block font-semibold text-wine">{t.name}</span>
+                    <span className="block text-sm text-muted">{t.matter}</span>
                   </figcaption>
                 </figure>
               </motion.li>

@@ -16,7 +16,7 @@ export default function HomeDocumentation({ data }: { data: HomeDocumentationDat
         <div className="lg:col-span-5">
           <Reveal>
             <span className="eyebrow">{data.eyebrow}</span>
-            <h2 className="mt-5 text-4xl text-wine sm:text-5xl lg:text-6xl">
+            <h2 className="mt-5 text-2xl text-wine sm:text-5xl lg:text-6xl">
               {data.title} <span className="text-highlight">{data.highlight}</span>
             </h2>
             <p className="mt-6 text-lg leading-relaxed text-muted">{data.description}</p>
@@ -32,9 +32,9 @@ export default function HomeDocumentation({ data }: { data: HomeDocumentationDat
             <Reveal key={doc.url} delay={i * 0.1} direction="left">
               <Link href={doc.url} className="group relative flex items-center gap-6 overflow-hidden border border-wine/10 bg-cream p-7 transition-colors duration-500 hover:border-wine sm:p-10">
                 <span className="absolute inset-0 origin-left scale-x-0 bg-wine transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-x-100" />
-                <span className="relative font-serif text-5xl text-gold italic">{String(i + 1).padStart(2, "0")}</span>
+                <span className="relative font-serif text-lg md:text-5xl text-gold italic">{String(i + 1).padStart(2, "0")}</span>
                 <span className="relative flex-1">
-                  <span className="flex items-center gap-3 font-serif text-3xl text-wine transition-colors group-hover:text-white">
+                  <span className="flex items-center gap-3 font-serif text-xl md:text-3xl text-wine transition-colors group-hover:text-white">
                     <Icon name={doc.icon} className="h-6 w-6 text-gold" />
                     {doc.title}
                   </span>

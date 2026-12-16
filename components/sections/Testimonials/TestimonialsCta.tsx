@@ -12,7 +12,7 @@ export default function TestimonialsCta({ data }: { data: TestimonialsCtaData })
       <div className="container-site relative text-center">
         <Reveal>
           <span className="eyebrow">{data.eyebrow}</span>
-          <h2 className="mx-auto mt-6 max-w-3xl text-4xl sm:text-5xl lg:text-6xl">
+          <h2 className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] mx-auto mt-6 max-w-3xl">
             {data.title} <span className="text-highlight text-gold-light">{data.highlight}</span>
           </h2>
           {data.description && <p className="mx-auto mt-6 max-w-xl text-lg text-white/70">{data.description}</p>}

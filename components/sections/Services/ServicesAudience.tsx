@@ -15,7 +15,7 @@ export default function ServicesAudience({ data }: { data: ServicesAudienceData 
                 <Image src={a.image} alt="" fill sizes="(min-width:1024px) 25vw, 50vw" className="object-cover" />
               </div>
               <div className="flex flex-col justify-center p-8 lg:p-10">
-                <h3 className="text-3xl text-wine">{a.title}</h3>
+                <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] text-wine">{a.title}</h3>
                 <p className="mt-3 text-sm text-muted">{a.text}</p>
                 <ul className="mt-6 space-y-2">
                   {a.points.map((p) => (

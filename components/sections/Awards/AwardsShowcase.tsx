@@ -29,7 +29,7 @@ export default function AwardsShowcase({ data }: { data: AwardsShowcaseData }) {
               <p className="relative mt-8 text-xs font-semibold tracking-[0.25em] text-gold uppercase">
                 {a.year} · {data.sampleLabel}
               </p>
-              <h3 className="relative mt-3 text-3xl">{a.title}</h3>
+              <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] relative mt-3">{a.title}</h3>
               <p className="relative mt-2 font-serif text-lg text-gold-light/80 italic">{a.issuer}</p>
               <p className="relative mt-5 text-sm leading-relaxed text-white/65">{a.text}</p>
             </StaggerItem>

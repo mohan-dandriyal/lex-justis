@@ -24,7 +24,7 @@ export default function Footer({ data }: { data: FooterData }) {
         <div className="grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
           <Reveal>
             <span className="eyebrow">{data.ctaBand.eyebrow}</span>
-            <p className="mt-6 max-w-3xl font-serif text-4xl leading-[1.1] sm:text-5xl lg:text-6xl">
+            <p className="mt-6 max-w-3xl font-serif text-2xl leading-[1.1] md:text-5xl lg:text-6xl">
               {data.ctaBand.title} <span className="text-highlight text-gold-light">{data.ctaBand.highlight}</span>
             </p>
           </Reveal>

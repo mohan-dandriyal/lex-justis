@@ -22,7 +22,7 @@ export default function FaqCenter({ data }: { data: FaqCenterData }) {
       <div className="container-site">
         <div className="mx-auto max-w-3xl text-center">
           <span className="eyebrow">{data.eyebrow}</span>
-          <h2 className="mt-4 text-4xl text-wine lg:text-5xl">
+          <h2 className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] mt-4 text-wine">
             {data.title} <span className="text-highlight">{data.highlight}</span>
           </h2>
           <label className="relative mt-10 block">

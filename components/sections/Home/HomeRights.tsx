@@ -33,7 +33,7 @@ export default function HomeRights({ data }: { data: HomeRightsData }) {
                 <span className={`flex h-12 w-12 items-center justify-center transition-colors ${active === i ? "bg-gold text-white" : "bg-white text-gold"}`}>
                   <Icon name={g.icon} />
                 </span>
-                <span className={`font-serif text-2xl transition-colors sm:text-3xl ${active === i ? "text-wine" : "text-wine/50 group-hover:text-wine"}`}>{g.title}</span>
+                <span className={`font-serif text-xl transition-colors md:text-3xl ${active === i ? "text-wine" : "text-wine/50 group-hover:text-wine"}`}>{g.title}</span>
               </button>
             ))}
           </div>

@@ -18,7 +18,7 @@ interface Props {
 function Block({ title, children, id }: { title: string; children: React.ReactNode; id?: string }) {
   return (
     <Reveal as="section" className="scroll-mt-32 border-t border-wine/10 pt-12">
-      <h2 id={id} className="text-4xl text-wine lg:text-5xl">
+      <h2 id={id} className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] text-wine">
         {title}
       </h2>
       <div className="mt-8">{children}</div>
@@ -59,7 +59,7 @@ export default function ServiceDetailContent({ service, settings, others, lawyer
               {service.situations.map((s) => (
                 <div key={s.title} className="group bg-wine p-8 text-white transition-colors hover:bg-gold">
                   <Icon name={s.icon} className="h-8 w-8 text-gold-light group-hover:text-white" />
-                  <h3 className="mt-8 text-2xl">{s.title}</h3>
+                  <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] mt-8">{s.title}</h3>
                   <p className="mt-2 text-sm text-white/70">{s.text}</p>
                 </div>
               ))}
@@ -71,7 +71,7 @@ export default function ServiceDetailContent({ service, settings, others, lawyer
               {service.process.map((p, i) => (
                 <li key={p.title} className="bg-cream p-6 xl:bg-white">
                   <span className="font-serif text-5xl text-gold italic">{String(i + 1).padStart(2, "0")}</span>
-                  <h3 className="mt-4 text-2xl text-wine">{p.title}</h3>
+                  <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] mt-4 text-wine">{p.title}</h3>
                   <p className="mt-2 text-sm text-muted">{p.text}</p>
                 </li>
               ))}

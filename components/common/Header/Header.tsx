@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowUpRight, ChevronDown, Clock, Mail, Menu, Phone, X } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Menu,  X } from "lucide-react";
 import { useEffect, useState } from "react";
 import Icon from "@/components/ui/Icon";
 import type { HeaderData, NavItem } from "@/types/section";
@@ -59,32 +59,11 @@ export default function Header({ data }: { data: HeaderData }) {
   return (
     <>
       <header className="fixed inset-x-0 top-0 z-50">
-        {/* Utility bar */}
-        <div className={`hidden overflow-hidden bg-wine-deep text-white/70 transition-all duration-500 lg:block ${scrolled ? "max-h-0" : "max-h-10"}`}>
-          <div className="container-site flex h-10 items-center justify-between text-xs">
-            <p className="flex items-center gap-2">
-              <span className="h-1.5 w-1.5 rounded-full bg-gold" />
-              {data.topBar.notice}
-            </p>
-            <div className="flex items-center gap-6">
-              <a href={`tel:${data.topBar.phone.replace(/[^+\d]/g, "")}`} className="flex items-center gap-2 hover:text-gold-light">
-                <Phone className="h-3.5 w-3.5" /> {data.topBar.phone}
-              </a>
-              <a href={`mailto:${data.topBar.email}`} className="flex items-center gap-2 hover:text-gold-light">
-                <Mail className="h-3.5 w-3.5" /> {data.topBar.email}
-              </a>
-              <span className="flex items-center gap-2">
-                <Clock className="h-3.5 w-3.5" /> {data.topBar.hours}
-              </span>
-            </div>
-          </div>
-        </div>
-
         {/* Main bar */}
         <div className={`transition-all duration-500 ${solid ? "bg-wine/95 shadow-[0_10px_40px_-20px_rgba(0,0,0,0.6)] backdrop-blur-md" : "bg-transparent"}`}>
           <div className={`container-site flex items-center justify-between gap-6 transition-all duration-500 ${scrolled ? "h-[72px]" : "h-[72px] lg:h-[84px]"}`}>
             <Link href="/" aria-label="LexJustishome" className="relative shrink-0 left-[-2%]">
-              <Image src={data.logo} alt={data.logoAlt} width={2170} height={823} priority className="h-11 w-auto lg:h-18" />
+              <Image src={data.logo} alt={data.logoAlt} width={2170} height={823} priority className="h-16 w-auto lg:h-18" />
             </Link>
 
             <nav aria-label="Main" className="hidden h-full items-center xl:flex">

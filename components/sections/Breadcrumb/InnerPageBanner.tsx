@@ -57,7 +57,7 @@ export default function InnerPageBanner({
   return (
     <section ref={ref} className="relative overflow-hidden bg-wine text-white">
       <div className="line-pattern absolute inset-y-0 left-0 w-full opacity-30 lg:w-1/2" aria-hidden="true" />
-      <div className="grid lg:h-[520px] lg:grid-cols-2">
+      <div className="grid lg:min-h-[520px] lg:grid-cols-2">
         <div className="container-site relative flex flex-col justify-center py-10 lg:mr-0 lg:max-w-[683px] lg:py-12 lg:pr-12">
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease }}>
             <Breadcrumbs items={breadcrumbs} />
@@ -69,7 +69,7 @@ export default function InnerPageBanner({
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.15, ease }}
-            className="mt-4 text-4xl leading-[1.08] sm:text-5xl xl:text-[3.75rem]"
+            className="text-3xl sm:text-5xl xl:text-[4.75rem] [overflow-wrap:anywhere] mt-4 leading-[1.08]"
           >
             {title} {highlight && <span className="text-highlight">{highlight}</span>}
           </motion.h1>

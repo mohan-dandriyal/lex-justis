@@ -20,7 +20,7 @@ export default function SectionHeading({ eyebrow, title, highlight, description,
         <span className="eyebrow">{eyebrow}</span>
       </Reveal>
       <Reveal delay={0.08}>
-        <Heading className={`mt-4 text-4xl sm:text-5xl lg:text-6xl ${tone === "light" ? "text-white" : "text-wine"}`}>
+        <Heading className={`mt-4 text-2xl sm:text-5xl lg:text-6xl ${tone === "light" ? "text-white" : "text-wine"}`}>
           {title} {highlight && <span className="text-highlight">{highlight}</span>}
         </Heading>
       </Reveal>

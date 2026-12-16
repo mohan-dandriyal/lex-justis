@@ -24,7 +24,7 @@ export default function NoticeTimeline({ data }: { data: NoticeTimelineData }) {
               className={`relative mb-10 pl-16 md:w-1/2 md:pl-0 ${i % 2 ? "md:ml-auto md:pl-14" : "md:pr-14 md:text-right"}`}
             >
               <span className={`absolute top-1 left-0 flex h-10 w-10 items-center justify-center rounded-full bg-wine font-serif text-gold-light md:left-auto ${i % 2 ? "md:-left-5" : "md:-right-5"}`}>{i + 1}</span>
-              <h3 className="text-3xl text-wine">{s.title}</h3>
+              <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] text-wine">{s.title}</h3>
               <p className="mt-2 text-muted">{s.text}</p>
             </motion.li>
           ))}

@@ -59,7 +59,7 @@ export default function PolicyContent({ data }: { data: PolicyData }) {
                 <div className="flex gap-6">
                   <span className="font-serif text-5xl leading-none text-gold italic">{String(i + 1).padStart(2, "0")}</span>
                   <div>
-                    <h2 id={s.id} className="text-3xl text-wine">
+                    <h2 id={s.id} className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] text-wine">
                       {s.title}
                     </h2>
                     <SectionBody section={s} />
@@ -85,7 +85,7 @@ export default function PolicyContent({ data }: { data: PolicyData }) {
             {data.sections.map((s) => (
               <Reveal key={s.id} className="text-center">
                 <span className="mx-auto block h-10 w-px bg-gold" />
-                <h2 id={s.id} className="mt-6 text-4xl text-wine">
+                <h2 id={s.id} className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] mt-6 text-wine">
                   {s.title}
                 </h2>
                 <SectionBody section={s} />
@@ -118,7 +118,7 @@ export default function PolicyContent({ data }: { data: PolicyData }) {
           <p className="bg-cream p-8 text-lg leading-relaxed text-wine">{data.summary}</p>
           {data.sections.map((s) => (
             <section key={s.id} className="mt-8">
-              <h2 id={s.id} className="scroll-mt-32 text-4xl text-wine">
+              <h2 id={s.id} className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] scroll-mt-32 text-wine">
                 {s.title}
               </h2>
               <SectionBody section={s} />

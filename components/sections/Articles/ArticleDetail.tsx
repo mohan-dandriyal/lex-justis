@@ -43,7 +43,7 @@ export default function ArticleDetail({ article, related, settings }: Props) {
               switch (block.type) {
                 case "h2":
                   return (
-                    <h2 key={i} id={block.id} className="mt-12 mb-5 scroll-mt-32 text-4xl text-wine">
+                    <h2 key={i} id={block.id} className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] mt-12 mb-5 scroll-mt-32 text-wine">
                       {block.text}
                     </h2>
                   );
@@ -96,7 +96,7 @@ export default function ArticleDetail({ article, related, settings }: Props) {
 
       <section className="section-y bg-cream">
         <div className="container-site">
-          <h2 className="text-4xl text-wine lg:text-5xl">{ui.relatedArticles}</h2>
+          <h2 className="text-2xl sm:text-5xl lg:text-6xl [overflow-wrap:anywhere] text-wine">{ui.relatedArticles}</h2>
           <ul className="mt-10 grid gap-8 md:grid-cols-3">
             {related.map((r) => (
               <li key={r.slug}>

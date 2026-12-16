@@ -18,7 +18,7 @@ export default function NoticeTypes({ data }: { data: NoticeTypesData }) {
                 <span className="font-serif text-6xl leading-none text-wine/15 transition-colors group-hover:text-gold">{String(i + 1).padStart(2, "0")}</span>
                 <Icon name={t.icon} className="h-6 w-6 text-gold" />
               </div>
-              <h3 className="mt-6 text-3xl text-wine">{t.title}</h3>
+              <h3 className="text-lg md:text-2xl [overflow-wrap:anywhere] mt-6 text-wine">{t.title}</h3>
               <p className="mt-2 text-sm text-muted">{t.text}</p>
             </Reveal>
           ))}

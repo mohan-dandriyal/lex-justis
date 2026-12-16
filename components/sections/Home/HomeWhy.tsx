@@ -16,7 +16,7 @@ export default function HomeWhy({ data }: { data: HomeWhyData }) {
             <Image src={data.image} alt="" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover transition-transform duration-[1.5s] group-hover:scale-105" />
             <div className="absolute inset-0 bg-gradient-to-t from-wine via-wine/30 to-transparent" />
             <blockquote className="absolute inset-x-0 bottom-0 p-8 text-white lg:p-12">
-              <p className="font-serif text-3xl leading-tight italic lg:text-4xl">“{data.quote.text}”</p>
+              <p className="font-serif text-xl md:text-3xl leading-tight italic lg:text-4xl">“{data.quote.text}”</p>
               <footer className="mt-4 text-xs tracking-[0.2em] text-gold-light uppercase">— {data.quote.author}</footer>
             </blockquote>
           </StaggerItem>
@@ -25,7 +25,7 @@ export default function HomeWhy({ data }: { data: HomeWhyData }) {
             <StaggerItem key={f.title} className={`group flex flex-col justify-between p-8 transition-colors duration-500 ${i === 1 ? "bg-gold text-white" : "bg-white hover:bg-wine hover:text-white"}`}>
               <Icon name={f.icon} className={`h-9 w-9 ${i === 1 ? "text-white" : "text-gold"}`} strokeWidth={1.25} />
               <div>
-                <h3 className="mt-8 text-3xl">{f.title}</h3>
+                <h3 className="mt-8 text-xl">{f.title}</h3>
                 <p className={`mt-2 text-sm leading-relaxed ${i === 1 ? "text-white/80" : "text-muted group-hover:text-white/70"}`}>{f.text}</p>
               </div>
             </StaggerItem>
